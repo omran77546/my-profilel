@@ -1,0 +1,72 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+  direction: rtl; /* للغة العربية */
+}
+
+/* ===== Header ===== */
+header {
+  background: #4facfe;
+  color: white;
+  padding: 15px 0;
+}
+
+.navbar .nav2 ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar .nav2 ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar .nav2 ul li a:hover,
+.navbar .nav2 ul li a.active {
+  background: white;
+  color: #4facfe;
+}
+
+/* ===== Main ===== */
+main {
+  padding: 60px 20px;
+}
+
+main h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #4facfe;
+}
+
+main p {
+  font-size: 20px;
+  font-weight: 500;
+  color: #555;
+  margin-top: 15px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}

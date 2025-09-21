@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background: #4facfe;
+  color: white;
+  padding: 15px 0;
+}
+
+.navbar .nav2 ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar .nav2 ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar .nav2 ul li a:hover,
+.navbar .nav2 ul li a#Home.active {
+  background: white;
+  color: #4facfe;
+}
+
+/* ===== Main Content ===== */
+main.container {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #4facfe;
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+  padding: 15px;
+  text-align: center;
+}
+
+table th {
+  background: #4facfe;
+  color: white;
+  font-size: 18px;
+}
+
+table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+table tr:hover {
+  background: #e0f0ff;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
